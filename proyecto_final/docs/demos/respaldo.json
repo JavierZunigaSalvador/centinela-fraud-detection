@@ -1,0 +1,51 @@
+{
+  "ts_utc": "2026-11-28T03:31:12+00:00",
+  "normal": {
+    "id_prediccion": "db3b69e5-a16f-412e-b6b0-4b94d7266d47",
+    "trans_num": "c41ee8fafceb3d02a63ef5f5a988f5f2",
+    "probabilidad": 0.9921045804864069,
+    "decision": "retener",
+    "umbral_verificar": 0.23999331074785862,
+    "umbral_retener": 0.8493347639207266,
+    "modelo": "centinela-modelo",
+    "version_modelo": "5",
+    "alias": "champion",
+    "run_id": "78983a0156364f048c5f2a761da29013",
+    "respaldo": false,
+    "motivo_respaldo": null,
+    "latencia_ms": 9.298,
+    "timestamp_utc": "2026-11-28T03:31:11.986329"
+  },
+  "respaldo": {
+    "id_prediccion": "20009ffa-50cc-4413-8ea9-47de59db733d",
+    "trans_num": "c41ee8fafceb3d02a63ef5f5a988f5f2",
+    "probabilidad": null,
+    "decision": "verificar",
+    "umbral_verificar": 0.23999331074785862,
+    "umbral_retener": 0.8493347639207266,
+    "modelo": "reglas_fijas_pset1",
+    "version_modelo": "5",
+    "alias": "champion",
+    "run_id": "78983a0156364f048c5f2a761da29013",
+    "respaldo": true,
+    "motivo_respaldo": "interruptor de respaldo activado",
+    "latencia_ms": 0.817,
+    "timestamp_utc": "2026-11-28T03:31:12.032709"
+  },
+  "restaurado": {
+    "id_prediccion": "99d62b5f-2aed-402e-9af1-9e7be622f527",
+    "trans_num": "c41ee8fafceb3d02a63ef5f5a988f5f2",
+    "probabilidad": 0.9921045804864069,
+    "decision": "retener",
+    "umbral_verificar": 0.23999331074785862,
+    "umbral_retener": 0.8493347639207266,
+    "modelo": "centinela-modelo",
+    "version_modelo": "5",
+    "alias": "champion",
+    "run_id": "78983a0156364f048c5f2a761da29013",
+    "respaldo": false,
+    "motivo_respaldo": null,
+    "latencia_ms": 9.208,
+    "timestamp_utc": "2026-11-28T03:31:12.105942"
+  }
+}
