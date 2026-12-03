@@ -1,0 +1,24 @@
+# Credenciales: nunca se suben
+.env
+.env.*
+!.env.example
+**/secrets/*
+!**/secrets/.gitkeep
+*.p8
+*.pem
+*.key
+
+# Datos pesados que se regeneran (ver README): snapshot de la OBT (189 MB) y predicciones completas (65 MB)
+obt_snapshot.parquet
+predicciones_completas.parquet
+**/data/
+
+# Artefactos locales
+**/__pycache__/
+.ipynb_checkpoints/
+mlruns/
+*.log
+.DS_Store
+
+# Notas privadas del asistente de código
+CLAUDE*.md
